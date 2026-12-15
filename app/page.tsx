@@ -10,12 +10,6 @@ export const metadata: Metadata = {
   title: "HAI DANG IMPORT AND EXPORT LIMITED - Global Trade, Fashion Retail, Digital Growth",
   description:
     "Professional import-export company based in Hong Kong specializing in international trade, premium fashion retail, and digital advertising solutions. Registered in Wan Chai with global reach.",
-  openGraph: {
-    title: "HAI DANG IMPORT AND EXPORT LIMITED - Global Trade, Fashion Retail, Digital Growth",
-    description:
-      "Professional import-export company based in Hong Kong specializing in international trade, premium fashion retail, and digital advertising solutions.",
-    type: "website",
-  },
 }
 
 export default function HomePage() {

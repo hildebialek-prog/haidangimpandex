@@ -4,6 +4,9 @@ import { GeistSans } from "geist/font/sans"
 import { GeistMono } from "geist/font/mono"
 import "./globals.css"
 
+const publicAssetUrl = "https://haidangimpandex.vercel.app"
+const socialImage = `${publicAssetUrl}/Performance-Marketing.jpg`
+
 export const metadata: Metadata = {
   title: {
     default: "HAI DANG IMPORT AND EXPORT LIMITED - Global Trade, Fashion Retail, Digital Growth",
@@ -48,9 +51,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
+        url: socialImage,
+        width: 1800,
+        height: 962,
         alt: "HAI DANG IMPORT AND EXPORT LIMITED - Hong Kong Trading Company",
       },
     ],
@@ -60,7 +63,7 @@ export const metadata: Metadata = {
     title: "HAI DANG IMPORT AND EXPORT LIMITED - Global Trade & Fashion",
     description:
       "Professional import-export company based in Hong Kong specializing in international trade, premium fashion retail, and digital advertising solutions.",
-    images: ["/og-image.jpg"],
+    images: [socialImage],
   },
   robots: {
     index: true,
@@ -95,7 +98,7 @@ export default function RootLayout({
               "@type": "Organization",
               name: "HAI DANG IMPORT AND EXPORT LIMITED",
               url: "https://haidangimex.com",
-              logo: "https://haidangimex.com/logo.png",
+              logo: `${publicAssetUrl}/placeholder-logo-web.jpg`,
               description:
                 "Professional import-export company based in Hong Kong specializing in international trade, premium fashion retail, and digital advertising solutions.",
               address: {

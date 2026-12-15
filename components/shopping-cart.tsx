@@ -33,7 +33,7 @@ export function ShoppingCartSheet() {
       name: "Elegant Evening Dress",
       price: 159,
       quantity: 1,
-      image: "/black-evening-dress.png",
+      image: "/placeholder.svg",
       size: "M",
       color: "Black",
     },

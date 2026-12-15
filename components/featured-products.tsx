@@ -30,7 +30,7 @@ const featuredProducts = [
     id: "51",
     name: "Men's Belt, Reversible Belt Adjustable For Gift Men 1.25”",
     price: 299,
-    image: "/accessories/1.jpg",
+    image: "/Accessories/1.jpg",
     category: "Accessories",
   },
   {

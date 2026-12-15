@@ -19,7 +19,7 @@ export const products: Product[] = [
       "/elegant-white-dress-shirt-front-view.png",
       "/elegant-white-dress-shirt-back-view.png",
       "/elegant-white-dress-shirt-detail-collar.png",
-      "/elegant-white-dress-shirt-on-model.png",
+      "/elegant-white-dress-shirt-on-hanger.png",
     ],
     category: "Men's Fashion",
     description:
@@ -1780,10 +1780,10 @@ export const products: Product[] = [
       id: "51",
       name: "Men's Belt, Reversible Belt Adjustable For Gift Men 1.25”",
       images: [
-        "/accessories/1.jpg",
-        "/accessories/1.1.jpg",
-        "/accessories/1.2.jpg",
-        "/accessories/1.3.jpg"
+        "/Accessories/1.jpg",
+        "/Accessories/1.1.jpg",
+        "/Accessories/1.2.jpg",
+        "/Accessories/1.3.jpg"
       ],
       category: "Accessories",
       description: "Reversible genuine leather belt for men, adjustable for perfect fit. Removable buckle allows easy cut-to-fit customization. Ideal for gift or everyday use.",
@@ -1803,10 +1803,10 @@ export const products: Product[] = [
       id: "52",
       name: "Mens Belts Leather 1 Pack - 1.25\" Reversible Belts for Dress Pants",
       images: [
-        "/accessories/2.jpg",
-        "/accessories/2.1.jpg",
-        "/accessories/2.2.jpg",
-        "/accessories/2.3.jpg"
+        "/Accessories/2.jpg",
+        "/Accessories/2.1.jpg",
+        "/Accessories/2.2.jpg",
+        "/Accessories/2.3.jpg"
       ],
       category: "Accessories",
       description: "Premium leather reversible belt for men, perfect for dress pants and formal occasions. One belt, two styles.",
@@ -1824,10 +1824,10 @@ export const products: Product[] = [
       id: "53",
       name: "Men's 35mm Classic Buckle Leather Belt for Jeans",
       images: [
-        "/accessories/3.jpg",
-        "/accessories/3.1.jpg",
-        "/accessories/3.2.jpg",
-        "/accessories/3.3.jpg"
+        "/Accessories/3.jpg",
+        "/Accessories/3.1.jpg",
+        "/Accessories/3.2.jpg",
+        "/Accessories/3.3.jpg"
       ],
       category: "Accessories",
       description: "Classic genuine leather belt with 35mm buckle, ideal for jeans and casual wear. Durable and stylish.",
@@ -1846,9 +1846,9 @@ export const products: Product[] = [
       id: "54",
       name: "Women Belts For Jeans Dresses Pants Ladies Leather Waist Belt with Gold Buckle",
       images: [
-        "/accessories/4.jpg",
-        "/accessories/4.1.jpg",
-        "/accessories/4.2.jpg"
+        "/Accessories/4.jpg",
+        "/Accessories/4.1.jpg",
+        "/Accessories/4.2.jpg"
       ],
       category: "Accessories",
       description: "Elegant leather belt for women with gold buckle, suitable for jeans, dresses, and pants. Adds a stylish touch to any outfit.",
@@ -1867,9 +1867,9 @@ export const products: Product[] = [
       id: "55",
       name: "Leather Ratchet Belt Men 2 Pack - Customizable Fit, Effortless Style (35mm)",
       images: [
-        "/accessories/5.jpg",
-        "/accessories/5.1.jpg",
-        "/accessories/5.2.jpg"
+        "/Accessories/5.jpg",
+        "/Accessories/5.1.jpg",
+        "/Accessories/5.2.jpg"
       ],
       category: "Accessories",
       description: "Set of 2 genuine leather ratchet belts for men, customizable fit and effortless style. Easy to adjust for comfort.",
@@ -1888,10 +1888,10 @@ export const products: Product[] = [
       id: "56",
       name: "Men's Nylon Belts, 5 Pack Military Canvas Outdoor Metal-free Belts",
       images: [
-        "/accessories/6.jpg",
-        "/accessories/6.1.jpg",
-        "/accessories/6.2.jpg",
-        "/accessories/6.3.jpg"
+        "/Accessories/6.jpg",
+        "/Accessories/6.1.jpg",
+        "/Accessories/6.2.jpg",
+        "/Accessories/6.3.jpg"
       ],
       category: "Accessories",
       description: "Pack of 5 men's nylon belts, casual and military style, metal-free for outdoor use. Durable and easy to clean.",
@@ -1910,10 +1910,10 @@ export const products: Product[] = [
       id: "57",
       name: "Mens Work Belts, Holeless Adjustable Canvas Web Cloth Fabric Belts",
       images: [
-        "/accessories/7.jpg",
-        "/accessories/7.1.jpg",
-        "/accessories/7.2.jpg",
-        "/accessories/7.3.jpg"
+        "/Accessories/7.jpg",
+        "/Accessories/7.1.jpg",
+        "/Accessories/7.2.jpg",
+        "/Accessories/7.3.jpg"
       ],
       category: "Accessories",
       description: "Holeless adjustable canvas web belt for men, suitable for casual, business, and work outfits. Comfortable and easy to adjust.",
@@ -1932,10 +1932,10 @@ export const products: Product[] = [
       id: "58",
       name: "Shoulder Bag for Women Cute Hobo Purses and Handbags Retro Clutch",
       images: [
-        "/accessories/8.jpg",
-        "/accessories/8.1.jpg",
-        "/accessories/8.2.jpg",
-        "/accessories/8.3.jpg"
+        "/Accessories/8.jpg",
+        "/Accessories/8.1.jpg",
+        "/Accessories/8.2.jpg",
+        "/Accessories/8.3.jpg"
       ],
       category: "Accessories",
       description: "Retro style hobo shoulder bag for women, cute design for daily use. Spacious and stylish with zipper closure.",
@@ -1954,10 +1954,10 @@ export const products: Product[] = [
       id: "59",
       name: "Slouchy Hobo Bags for Women Leather Shoulder Bag Everyday Purse",
       images: [
-        "/accessories/9.jpg",
-        "/accessories/9.1.jpg",
-        "/accessories/9.2.jpg",
-        "/accessories/9.3.jpg"
+        "/Accessories/9.jpg",
+        "/Accessories/9.1.jpg",
+        "/Accessories/9.2.jpg",
+        "/Accessories/9.3.jpg"
       ],
       category: "Accessories",
       description: "Vintage slouchy hobo bag for women, faux leather with zipper. Perfect for everyday use, spacious and comfortable.",
@@ -1977,10 +1977,10 @@ export const products: Product[] = [
       id: "60",
       name: "Geometric Luminous Purses and Handbags Holographic Reflective Crossbody Bag",
       images: [
-        "/accessories/10.jpg",
-        "/accessories/10.1.jpg",
-        "/accessories/10.2.jpg",
-        "/accessories/10.3.jpg"
+        "/Accessories/10.jpg",
+        "/Accessories/10.1.jpg",
+        "/Accessories/10.2.jpg",
+        "/Accessories/10.3.jpg"
       ],
       category: "Accessories",
       description: "Unique geometric luminous purse, holographic reflective crossbody bag for women. Eye-catching design, easy to care for.",
@@ -1999,10 +1999,10 @@ export const products: Product[] = [
       id: "61",
       name: "Trendy Leather Crossbody Purse with Adjustable Strap, Women's Shoulder Handbag",
       images: [
-        "/accessories/11.jpg",
-        "/accessories/11.1.jpg",
-        "/accessories/11.2.jpg",
-        "/accessories/11.3.jpg"
+        "/Accessories/11.jpg",
+        "/Accessories/11.1.jpg",
+        "/Accessories/11.2.jpg",
+        "/Accessories/11.3.jpg"
       ],
       category: "Accessories",
       description: "Trendy PU leather crossbody purse for women with adjustable strap. Zipper closure and fabric lining for secure and stylish storage.",
@@ -2022,10 +2022,10 @@ export const products: Product[] = [
       id: "62",
       name: "Casual Crossbody Bag with Anti Theft Pocket - Women Lightweight Purse",
       images: [
-        "/accessories/12.jpg",
-        "/accessories/12.1.jpg",
-        "/accessories/12.2.jpg",
-        "/accessories/12.3.jpg"
+        "/Accessories/12.jpg",
+        "/Accessories/12.1.jpg",
+        "/Accessories/12.2.jpg",
+        "/Accessories/12.3.jpg"
       ],
       category: "Accessories",
       description: "Lightweight casual crossbody bag for women, water-resistant nylon material with anti-theft pocket. Perfect for travel and daily use.",
@@ -2044,10 +2044,10 @@ export const products: Product[] = [
       id: "63",
       name: "Canvas Handbag Multi-Color Striped Lattice Cross Body Shoulder Purse Tote",
       images: [
-        "/accessories/13.jpg",
-        "/accessories/13.1.jpg",
-        "/accessories/13.2.jpg",
-        "/accessories/13.3.jpg"
+        "/Accessories/13.jpg",
+        "/Accessories/13.1.jpg",
+        "/Accessories/13.2.jpg",
+        "/Accessories/13.3.jpg"
       ],
       category: "Accessories",
       description: "Multi-color striped canvas handbag, crossbody and shoulder tote for women. Fashionable and practical for everyday use.",
@@ -2066,10 +2066,10 @@ export const products: Product[] = [
       id: "64",
       name: "Crossbody Purses for Women Trendy Vegan Leather, Cell Phone Camera Shoulder Handbags",
       images: [
-        "/accessories/14.jpg",
-        "/accessories/14.1.jpg",
-        "/accessories/14.2.jpg",
-        "/accessories/14.3.jpg"
+        "/Accessories/14.jpg",
+        "/Accessories/14.1.jpg",
+        "/Accessories/14.2.jpg",
+        "/Accessories/14.3.jpg"
       ],
       category: "Accessories",
       description: "Trendy vegan leather crossbody purse for women, designed for cell phone and camera with card slots. Zipper closure and polyester lining.",
@@ -2089,10 +2089,10 @@ export const products: Product[] = [
       id: "65",
       name: "Crossbody Bags For Women Pocketbooks Soft PU Leather Multi Pocket Shoulder Bag",
       images: [
-        "/accessories/15.jpg",
-        "/accessories/15.1.jpg",
-        "/accessories/15.2.jpg",
-        "/accessories/15.3.jpg"
+        "/Accessories/15.jpg",
+        "/Accessories/15.1.jpg",
+        "/Accessories/15.2.jpg",
+        "/Accessories/15.3.jpg"
       ],
       category: "Accessories",
       description: "Soft PU leather crossbody bag for women with multiple pockets. Practical and stylish, perfect for daily use.",
@@ -2112,10 +2112,10 @@ export const products: Product[] = [
       id: "66",
       name: "Retro Oval Sunglasses for Women Chic Cat Eye 90s Sunnies Lightweight Narrow Shades Trendy UV protection Sun Glasses",
       images: [
-        "/accessories/16.jpg",
-        "/accessories/16.1.jpg",
-        "/accessories/16.2.jpg",
-        "/accessories/16.3.jpg"
+        "/Accessories/16.jpg",
+        "/Accessories/16.1.jpg",
+        "/Accessories/16.2.jpg",
+        "/Accessories/16.3.jpg"
       ],
       category: "Accessories",
       description: "Retro oval sunglasses for women in chic cat eye 90s style. Lightweight, narrow shades with trendy UV protection.",
@@ -2131,10 +2131,10 @@ export const products: Product[] = [
       id: "67",
       name: "Classic Aviator Sunglasses for Men Women Driving Sun glasses Polarized Lens UV Blocking",
       images: [
-        "/accessories/17.jpg",
-        "/accessories/17.1.jpg",
-        "/accessories/17.2.jpg",
-        "/accessories/17.3.jpg"
+        "/Accessories/17.jpg",
+        "/Accessories/17.1.jpg",
+        "/Accessories/17.2.jpg",
+        "/Accessories/17.3.jpg"
       ],
       category: "Accessories",
       description: "Classic aviator sunglasses for men and women, ideal for driving. Polarized lens with UV blocking.",
@@ -2150,10 +2150,10 @@ export const products: Product[] = [
       id: "68",
       name: "Premium Vintage Round Sunglasses for Women Men Classic Retro Trendy Style",
       images: [
-        "/accessories/18.jpg",
-        "/accessories/18.1.jpg",
-        "/accessories/18.2.jpg",
-        "/accessories/18.3.jpg"
+        "/Accessories/18.jpg",
+        "/Accessories/18.1.jpg",
+        "/Accessories/18.2.jpg",
+        "/Accessories/18.3.jpg"
       ],
       category: "Accessories",
       description: "Premium vintage round sunglasses for women and men. Classic retro and trendy style.",
@@ -2169,10 +2169,10 @@ export const products: Product[] = [
       id: "69",
       name: "Polarized Sunglasses for Men and Women Semi-Rimless Frame Driving Sun glasses UV Blocking",
       images: [
-        "/accessories/19.jpg",
-        "/accessories/19.1.jpg",
-        "/accessories/19.2.jpg",
-        "/accessories/19.3.jpg"
+        "/Accessories/19.jpg",
+        "/Accessories/19.1.jpg",
+        "/Accessories/19.2.jpg",
+        "/Accessories/19.3.jpg"
       ],
       category: "Accessories",
       description: "Polarized sunglasses for men and women with semi-rimless frame. UV blocking, suitable for driving.",
@@ -2188,10 +2188,10 @@ export const products: Product[] = [
       id: "70",
       name: "Men's and Women's Guardrails Polarized Aviator Sunglasses",
       images: [
-        "/accessories/20.jpg",
-        "/accessories/20.1.jpg",
-        "/accessories/20.2.jpg",
-        "/accessories/20.3.jpg"
+        "/Accessories/20.jpg",
+        "/Accessories/20.1.jpg",
+        "/Accessories/20.2.jpg",
+        "/Accessories/20.3.jpg"
       ],
       category: "Accessories",
       description: "Guardrails polarized aviator sunglasses for men and women. Metal frames, classic style.",
@@ -2209,10 +2209,10 @@ export const products: Product[] = [
       id: "71",
       name: "Polarized Sports Sunglasses for Men, Mens Sunglasses Wrap Around UV400 Protection for Cycling Fishing Driving",
       images: [
-        "/accessories/21.jpg",
-        "/accessories/21.1.jpg",
-        "/accessories/21.2.jpg",
-        "/accessories/21.3.jpg"
+        "/Accessories/21.jpg",
+        "/Accessories/21.1.jpg",
+        "/Accessories/21.2.jpg",
+        "/Accessories/21.3.jpg"
       ],
       category: "Accessories",
       description: "Polarized sports sunglasses for men. Wrap around UV400 protection for cycling, fishing, and driving.",
@@ -2228,10 +2228,10 @@ export const products: Product[] = [
       id: "72",
       name: "Women Large Sunglasses, UV 400 Glasses Oversized Classic Trend Ladies Sunglasses Sparkling Large Frame",
       images: [
-        "/accessories/22.jpg",
-        "/accessories/22.1.jpg",
-        "/accessories/22.2.jpg",
-        "/accessories/22.3.jpg"
+        "/Accessories/22.jpg",
+        "/Accessories/22.1.jpg",
+        "/Accessories/22.2.jpg",
+        "/Accessories/22.3.jpg"
       ],
       category: "Accessories",
       description: "Women large sunglasses, UV 400 protection, oversized classic trend with sparkling large frame.",
@@ -2247,10 +2247,10 @@ export const products: Product[] = [
       id: "73",
       name: "Women Short Lace Gloves Sunblock Fingerless Bridal Wrist Gloves Opera Evening Wedding Tea Party Prom Cosplay 1920s",
       images: [
-        "/accessories/23.jpg",
-        "/accessories/23.1.jpg",
-        "/accessories/23.2.jpg",
-        "/accessories/23.3.jpg"
+        "/Accessories/23.jpg",
+        "/Accessories/23.1.jpg",
+        "/Accessories/23.2.jpg",
+        "/Accessories/23.3.jpg"
       ],
       category: "Accessories",
       description: "Women short lace gloves, sunblock fingerless bridal wrist gloves for opera, evening, wedding, tea party, prom, cosplay 1920s.",
@@ -2268,10 +2268,10 @@ export const products: Product[] = [
       id: "74",
       name: "Rhinestone Long Fishnet Gloves Mesh Rave Gloves Bling Elbow Length Evening Party Glove for Women and Girls",
       images: [
-        "/accessories/24.jpg",
-        "/accessories/24.1.jpg",
-        "/accessories/24.2.jpg",
-        "/accessories/24.3.jpg"
+        "/Accessories/24.jpg",
+        "/Accessories/24.1.jpg",
+        "/Accessories/24.2.jpg",
+        "/Accessories/24.3.jpg"
       ],
       category: "Accessories",
       description: "Rhinestone long fishnet gloves, mesh rave gloves, bling elbow length evening party glove for women and girls.",
@@ -2288,10 +2288,10 @@ export const products: Product[] = [
       id: "75",
       name: "Long Opera Party Gloves for Women 1920s 20s Satin Gloves Costumes Elbow Length Bridal Evening Dress, 21.6 inches",
       images: [
-        "/accessories/25.jpg",
-        "/accessories/25.1.jpg",
-        "/accessories/25.2.jpg",
-        "/accessories/25.3.jpg"
+        "/Accessories/25.jpg",
+        "/Accessories/25.1.jpg",
+        "/Accessories/25.2.jpg",
+        "/Accessories/25.3.jpg"
       ],
       category: "Accessories",
       description: "Long opera party gloves for women, 1920s satin gloves, costumes, elbow length bridal evening dress, 21.6 inches.",
@@ -2309,10 +2309,10 @@ export const products: Product[] = [
       id: "76",
       name: "Fairy Grunge Accessories: Ripped & Crochet Gloves - Grunge Aesthetic",
       images: [
-        "/accessories/26.jpg",
-        "/accessories/26.1.jpg",
-        "/accessories/26.2.jpg",
-        "/accessories/26.3.jpg"
+        "/Accessories/26.jpg",
+        "/Accessories/26.1.jpg",
+        "/Accessories/26.2.jpg",
+        "/Accessories/26.3.jpg"
       ],
       category: "Accessories",
       description: "Fairy grunge accessories: ripped & crochet gloves, perfect for grunge aesthetic.",
@@ -2329,10 +2329,10 @@ export const products: Product[] = [
       id: "77",
       name: "Women's Star Pattern Fingerless Thumb Hole Knitted Wrist Length Mitten Gloves",
       images: [
-        "/accessories/27.jpg",
-        "/accessories/27.1.jpg",
-        "/accessories/27.2.jpg",
-        "/accessories/27.3.jpg"
+        "/Accessories/27.jpg",
+        "/Accessories/27.1.jpg",
+        "/Accessories/27.2.jpg",
+        "/Accessories/27.3.jpg"
       ],
       category: "Accessories",
       description: "Women's star pattern fingerless thumb hole knitted wrist length mitten gloves.",
@@ -2350,10 +2350,10 @@ export const products: Product[] = [
       id: "78",
       name: "Long Opera Gloves for Women, 1920s Satin Stretchy Elbow Length Party Gloves Costumes Bridal, 20inch",
       images: [
-        "/accessories/28.jpg",
-        "/accessories/28.1.jpg",
-        "/accessories/28.2.jpg",
-        "/accessories/28.3.jpg"
+        "/Accessories/28.jpg",
+        "/Accessories/28.1.jpg",
+        "/Accessories/28.2.jpg",
+        "/Accessories/28.3.jpg"
       ],
       category: "Accessories",
       description: "Long opera gloves for women, 1920s satin stretchy elbow length party gloves, costumes bridal, 20inch.",
@@ -2371,10 +2371,10 @@ export const products: Product[] = [
       id: "79",
       name: "Women's Long Sheer Gloves Tulle Mesh Gloves 1920s Wedding Opera Tea Party Dance Glove",
       images: [
-        "/accessories/29.jpg",
-        "/accessories/29.1.jpg",
-        "/accessories/29.2.jpg",
-        "/accessories/29.3.jpg"
+        "/Accessories/29.jpg",
+        "/Accessories/29.1.jpg",
+        "/Accessories/29.2.jpg",
+        "/Accessories/29.3.jpg"
       ],
       category: "Accessories",
       description: "Women's long sheer gloves tulle mesh gloves, 1920s wedding opera tea party dance glove.",
@@ -2392,10 +2392,10 @@ export const products: Product[] = [
       id: "80",
       name: "Women's Punk Fingerless Glove Cosplay Ripped Gloves for Halloween Costume Party 1Pair",
       images: [
-        "/accessories/30.jpg",
-        "/accessories/30.1.jpg",
-        "/accessories/30.2.jpg",
-        "/accessories/30.3.jpg"
+        "/Accessories/30.jpg",
+        "/Accessories/30.1.jpg",
+        "/Accessories/30.2.jpg",
+        "/Accessories/30.3.jpg"
       ],
       category: "Accessories",
       description: "Women's punk fingerless glove cosplay ripped gloves for Halloween costume party (1 pair).",
@@ -2413,12 +2413,12 @@ export const products: Product[] = [
       id: "101",
       name: "Unisex Classic Leather Belt with Metal Buckle",
       images: [
-        "/accessories/1011.jpg",
-        "/accessories/1012.jpg",
-        "/accessories/1013.jpg",
-        "/accessories/1014.jpg",
-        "/accessories/1015.jpg",
-        "/accessories/1016.jpg"
+        "/Accessories/1011.jpg",
+        "/Accessories/1012.jpg",
+        "/Accessories/1013.jpg",
+        "/Accessories/1014.jpg",
+        "/Accessories/1015.jpg",
+        "/Accessories/1016.jpg"
       ],
       category: "Accessories",
       description: "Durable leather belt with a sleek metal buckle. Perfect for casual or office wear.",
@@ -2437,12 +2437,12 @@ export const products: Product[] = [
       id: "102",
       name: "Women's Lightweight Summer Scarf",
       images: [
-        "/accessories/1021.jpg",
-        "/accessories/1022.jpg",
-        "/accessories/1023.jpg",
-        "/accessories/1024.jpg",
-        "/accessories/1025.jpg",
-        "/accessories/1026.jpg"
+        "/Accessories/1021.jpg",
+        "/Accessories/1022.jpg",
+        "/Accessories/1023.jpg",
+        "/Accessories/1024.jpg",
+        "/Accessories/1025.jpg",
+        "/Accessories/1026.jpg"
       ],
       category: "Accessories",
       description: "Soft lightweight scarf with breathable fabric, ideal for summer outfits and layering.",
@@ -2461,13 +2461,13 @@ export const products: Product[] = [
       id: "103",
       name: "Men's Classic Knitted Beanie Hat",
       images: [
-        "/accessories/1031.jpg",
-        "/accessories/1032.jpg",
-        "/accessories/1033.jpg",
-        "/accessories/1034.jpg",
-        "/accessories/1035.jpg",
-        "/accessories/1036.jpg",
-        "/accessories/1037.jpg"
+        "/Accessories/1031.jpg",
+        "/Accessories/1032.jpg",
+        "/Accessories/1033.jpg",
+        "/Accessories/1034.jpg",
+        "/Accessories/1035.jpg",
+        "/Accessories/1036.jpg",
+        "/Accessories/1037.jpg"
       ],
       category: "Accessories",
       description: "Warm knitted beanie hat designed for comfort and casual style during colder months.",
@@ -2486,11 +2486,11 @@ export const products: Product[] = [
       id: "104",
       name: "Women's Everyday Tote Bag with Inner Pocket",
       images: [
-        "/accessories/1041.jpg",
-        "/accessories/1042.jpg",
-        "/accessories/1043.jpg",
-        "/accessories/1044.jpg",
-        "/accessories/1045.jpg"
+        "/Accessories/1041.jpg",
+        "/Accessories/1042.jpg",
+        "/Accessories/1043.jpg",
+        "/Accessories/1044.jpg",
+        "/Accessories/1045.jpg"
       ],
       category: "Accessories",
       description: "Spacious tote bag with inner pocket for organizing essentials. Great for work or shopping.",
@@ -2509,12 +2509,12 @@ export const products: Product[] = [
       id: "105",
       name: "Unisex Cotton Baseball Cap",
       images: [
-        "/accessories/1051.jpg",
-        "/accessories/1052.jpg",
-        "/accessories/1053.jpg",
-        "/accessories/1054.jpg",
-        "/accessories/1055.jpg",
-        "/accessories/1056.jpg"
+        "/Accessories/1051.jpg",
+        "/Accessories/1052.jpg",
+        "/Accessories/1053.jpg",
+        "/Accessories/1054.jpg",
+        "/Accessories/1055.jpg",
+        "/Accessories/1056.jpg"
       ],
       category: "Accessories",
       description: "Classic cotton baseball cap with adjustable strap. Perfect for casual wear and outdoor activities.",
@@ -2533,12 +2533,12 @@ export const products: Product[] = [
       id: "106",
       name: "Women's Elegant Pearl Drop Earrings",
       images: [
-        "/accessories/1061.jpg",
-        "/accessories/1062.jpg",
-        "/accessories/1063.jpg",
-        "/accessories/1064.jpg",
-        "/accessories/1065.jpg",
-        "/accessories/1066.jpg"
+        "/Accessories/1061.jpg",
+        "/Accessories/1062.jpg",
+        "/Accessories/1063.jpg",
+        "/Accessories/1064.jpg",
+        "/Accessories/1065.jpg",
+        "/Accessories/1066.jpg"
       ],
       category: "Accessories",
       description: "Classic pearl drop earrings that add elegance to both casual and formal outfits.",
@@ -2557,11 +2557,11 @@ export const products: Product[] = [
       id: "107",
       name: "Men's Slim Leather Wallet with Card Slots",
       images: [
-        "/accessories/1071.jpg",
-        "/accessories/1072.jpg",
-        "/accessories/1073.jpg",
-        "/accessories/1074.jpg",
-        "/accessories/1075.jpg"
+        "/Accessories/1071.jpg",
+        "/Accessories/1072.jpg",
+        "/Accessories/1073.jpg",
+        "/Accessories/1074.jpg",
+        "/Accessories/1075.jpg"
       ],
       category: "Accessories",
       description: "Compact slim wallet made from durable leather with multiple card slots and cash pocket.",
@@ -2580,9 +2580,9 @@ export const products: Product[] = [
     //   id: "108",
     //   name: "Women's Fashion Sunglasses with UV Protection",
     //   images: [
-    //     "/accessories/1081.jpg",
-    //     "/accessories/1082.jpg",
-    //     "/accessories/1083.jpg"
+    //     "/Accessories/1081.jpg",
+    //     "/Accessories/1082.jpg",
+    //     "/Accessories/1083.jpg"
     //   ],
     //   category: "Accessories",
     //   description: "Trendy sunglasses with UV400 protection to shield your eyes while keeping you stylish.",
@@ -2601,12 +2601,12 @@ export const products: Product[] = [
       id: "108",
       name: "Unisex Cotton Bucket Hat for Outdoor Activities",
       images: [
-        "/accessories/1081.jpg",
-        "/accessories/1082.jpg",
-        "/accessories/1083.jpg",
-        "/accessories/1084.jpg",
-        "/accessories/1085.jpg",
-        "/accessories/1086.jpg"
+        "/Accessories/1081.jpg",
+        "/Accessories/1082.jpg",
+        "/Accessories/1083.jpg",
+        "/Accessories/1084.jpg",
+        "/Accessories/1085.jpg",
+        "/Accessories/1086.jpg"
       ],
       category: "Accessories",
       description: "Casual bucket hat made from breathable cotton, ideal for outdoor activities, travel, and daily wear.",
@@ -2626,13 +2626,13 @@ export const products: Product[] = [
       id: "109",
       name: "Unisex Cozy Winter Knit Gloves",
       images: [
-        "/accessories/1091.jpg",
-        "/accessories/1092.jpg",
-        "/accessories/1093.jpg",
-        "/accessories/1094.jpg",
-        "/accessories/1095.jpg",
-        "/accessories/1096.jpg",
-        "/accessories/1097.jpg"
+        "/Accessories/1091.jpg",
+        "/Accessories/1092.jpg",
+        "/Accessories/1093.jpg",
+        "/Accessories/1094.jpg",
+        "/Accessories/1095.jpg",
+        "/Accessories/1096.jpg",
+        "/Accessories/1097.jpg"
       ],
       category: "Accessories",
       description: "Soft knit gloves designed to keep your hands warm during cold weather.",
@@ -2651,11 +2651,11 @@ export const products: Product[] = [
       id: "110",
       name: "Women's Adjustable Waist Belt with Decorative Buckle",
       images: [
-        "/accessories/1101.jpg",
-        "/accessories/1102.jpg",
-        "/accessories/1103.jpg",
-        "/accessories/1104.jpg",
-        "/accessories/1105.jpg"
+        "/Accessories/1101.jpg",
+        "/Accessories/1102.jpg",
+        "/Accessories/1103.jpg",
+        "/Accessories/1104.jpg",
+        "/Accessories/1105.jpg"
       ],
       category: "Accessories",
       description: "Stylish waist belt with a decorative buckle, perfect for dresses and tunics.",
